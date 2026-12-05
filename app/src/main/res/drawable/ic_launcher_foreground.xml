@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Brass 2x2 Rarity Grid Frame -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C59B43"
+        android:strokeWidth="2.2"
+        android:pathData="M28,28 H80 V80 H28 Z M54,28 V80 M28,54 H80" />
+    <!-- Top-left: Rare Light Bone Disc (1 of 4) -->
+    <path
+        android:fillColor="#F4EAD5"
+        android:strokeColor="#C59B43"
+        android:strokeWidth="2.0"
+        android:pathData="M41,31 A10,10 0 1,0 41,51 A10,10 0 1,0 41,31 Z" />
+    <!-- Center brass rosette on rare Light disc -->
+    <path
+        android:fillColor="#C59B43"
+        android:pathData="M41,37.5 A3.5,3.5 0 1,0 41,44.5 A3.5,3.5 0 1,0 41,37.5 Z" />
+    <!-- Top-right: Dark Ebony Disc -->
+    <path
+        android:fillColor="#1E1713"
+        android:strokeColor="#9C7A33"
+        android:strokeWidth="1.8"
+        android:pathData="M67,31 A10,10 0 1,0 67,51 A10,10 0 1,0 67,31 Z" />
+    <!-- Bottom-left: Dark Ebony Disc -->
+    <path
+        android:fillColor="#1E1713"
+        android:strokeColor="#9C7A33"
+        android:strokeWidth="1.8"
+        android:pathData="M41,57 A10,10 0 1,0 41,77 A10,10 0 1,0 41,57 Z" />
+    <!-- Bottom-right: Dark Ebony Disc -->
+    <path
+        android:fillColor="#1E1713"
+        android:strokeColor="#9C7A33"
+        android:strokeWidth="1.8"
+        android:pathData="M67,57 A10,10 0 1,0 67,77 A10,10 0 1,0 67,57 Z" />
+</vector>

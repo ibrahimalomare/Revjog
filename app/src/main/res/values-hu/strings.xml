@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Identity -->
+    <string name="app_name">Révjog</string>
+    <string name="app_subtitle">Átkelési jog</string>
+    <string name="app_year">1526</string>
+    <string name="app_motto">A ritkaság adja az erőt.</string>
+
+    <!-- Navigation & Main Menu -->
+    <string name="menu_new_game">Új játék</string>
+    <string name="menu_continue_game">Játék folytatása</string>
+    <string name="menu_local_multiplayer">Helyi kétjátékos mód</string>
+    <string name="menu_vs_ai">Játék a gép ellen</string>
+    <string name="menu_ai_vs_ai">Gép a gép ellen</string>
+    <string name="menu_practice_mode">Gyakorló mód</string>
+    <string name="menu_learn_to_play">Játékszabályok</string>
+    <string name="menu_statistics">Statisztikák</string>
+    <string name="menu_achievements">Eredmények</string>
+    <string name="menu_settings">Beállítások</string>
+    <string name="menu_about">A Révjogról</string>
+
+    <!-- Core Game Terminology -->
+    <string name="phase_propose">Felajánlás</string>
+    <string name="phase_choose">Választás</string>
+    <string name="color_light">Világos</string>
+    <string name="color_dark">Sötét</string>
+    <string name="result_victory">Győzelem</string>
+    <string name="result_defeat">Vereség</string>
+    <string name="result_draw">Döntetlen</string>
+    <string name="law_of_rarity">A ritkaság törvénye</string>
+
+    <!-- AI Difficulties -->
+    <string name="ai_beginner">Kezdő</string>
+    <string name="ai_easy">Könnyű</string>
+    <string name="ai_medium">Közepes</string>
+    <string name="ai_hard">Nehéz</string>
+    <string name="ai_master">Mester</string>
+
+    <!-- Game Configuration -->
+    <string name="config_title">Mérkőzés beállítása</string>
+    <string name="config_game_mode">Játékmód</string>
+    <string name="config_match_format">Mérkőzés típusa</string>
+    <string name="config_single_round">Egyfordulós (barátságos)</string>
+    <string name="config_official_two_round">Hivatalos kétfordulós mérkőzés</string>
+    <string name="config_player_light_name">Világos játékos neve</string>
+    <string name="config_player_dark_name">Sötét játékos neve</string>
+    <string name="config_default_player_1">1. játékos</string>
+    <string name="config_default_player_2">2. játékos</string>
+    <string name="config_human_color">Saját színed</string>
+    <string name="config_starting_proposer">Első felajánló</string>
+    <string name="config_ai_difficulty">Gép erőssége</string>
+    <string name="config_ai_light_difficulty">Világos gép erőssége</string>
+    <string name="config_ai_dark_difficulty">Sötét gép erőssége</string>
+    <string name="config_turn_timer">Lépésidő-korlát</string>
+    <string name="config_timer_off">Nincs korlát</string>
+    <string name="config_timer_seconds">%1$d mp</string>
+    <string name="config_start_match">Mérkőzés indítása</string>
+
+    <!-- Gameplay Screen -->
+    <string name="game_round_indicator">%1$d. forduló / %2$d</string>
+    <string name="game_turn_indicator">%1$d. kör / 18</string>
+    <string name="game_remaining_cells">Szabad mezők: %1$d</string>
+    <string name="game_propose_instruction">%1$s felajánlása: válassz két különböző üres mezőt.</string>
+    <string name="game_propose_one_selected">Kiválasztva: %1$s — válassz egy második üres mezőt.</string>
+    <string name="game_propose_ready">Felajánlás kész: %1$s és %2$s.</string>
+    <string name="game_choose_instruction">%1$s választása: döntsd el, melyik mezőre kerüljön a saját korongod.</string>
+    <string name="game_confirm_proposal">Felajánlás megerősítése</string>
+    <string name="game_clear_selection">Kijelölés törlése</string>
+    <string name="game_confirm_allocation">Választás megerősítése</string>
+    <string name="game_allocation_preview_option">Saját korong: %1$s · Ellenfélé: %2$s (Eredmény: %3$d–%4$d)</string>
+    <string name="game_ai_thinking">A gép gondolkodik…</string>
+    <string name="game_overlay_toggle">Pontozó négyzetek</string>
+    <string name="game_undo">Visszavonás</string>
+    <string name="game_hint">Stratégiai tipp</string>
+    <string name="game_pause">Szünet</string>
+    <string name="game_resume">Folytatás</string>
+    <string name="game_speed">Sebesség</string>
+    <string name="game_start_round_2">2. forduló indítása</string>
+    <string name="game_round_1_complete">Az 1. forduló véget ért (%1$d – %2$d). A 2. fordulóban a szerepek megfordulnak.</string>
+    <string name="game_exit_confirm_title">Kilépés a mérkőzésből</string>
+    <string name="game_exit_confirm_body">Az aktuális állás automatikusan mentésre kerül, és később folytathatod.</string>
+    <string name="action_confirm">Megerősítés</string>
+    <string name="action_cancel">Mégse</string>
+    <string name="action_back">Vissza</string>
+    <string name="action_next">Tovább</string>
+    <string name="action_finish">Befejezés</string>
+
+    <!-- Strategic Hints -->
+    <string name="hint_immediate_rarity">Tipp (%1$s): Azonnali ritkasági pont szerezhető ezen a lépésen.</string>
+    <string name="hint_block_rarity">Tipp (%1$s): Ezzel megakadályozod ellenfeled 2×2-es ritkasági pontszerzését.</string>
+    <string name="hint_create_trap">Tipp (%1$s): Kedvező feszültséget hoz létre a 2×2-es négyzetekben.</string>
+    <string name="hint_interior_control">Tipp (%1$s): A belső mezők 4 átfedő 2×2-es négyzetben is számítanak.</string>
+    <string name="hint_balanced">Tipp (%1$s): Kiegyensúlyozott felajánlás mindkét lehetséges választás ellen.</string>
+
+    <!-- Results Screen -->
+    <string name="results_title">Mérkőzés eredménye</string>
+    <string name="results_winner_banner">%1$s győzött!</string>
+    <string name="results_draw_banner">Döntetlen mérkőzés</string>
+    <string name="results_final_score">Végeredmény</string>
+    <string name="results_round_1">1. forduló</string>
+    <string name="results_round_2">2. forduló</string>
+    <string name="results_combined">Összesített pontszám</string>
+    <string name="results_duration">Játékidő: %1$s</string>
+    <string name="results_scoring_squares">Pontozó 2×2-es négyzetek (%1$d)</string>
+    <string name="results_rematch">Visszavágó</string>
+    <string name="results_replay">Visszajátszás</string>
+    <string name="results_main_menu">Főmenü</string>
+
+    <!-- Replay Screen -->
+    <string name="replay_title">Mérkőzés visszajátszása</string>
+    <string name="replay_turn_detail">%1$d. kör · Felajánlás: %2$s, %3$s · %4$s választotta: %5$s</string>
+    <string name="replay_initial_board">Kezdőállás — üres 6×6-os tábla</string>
+
+    <!-- Interactive Tutorial (8 Steps) -->
+    <string name="tutorial_title">Interaktív oktató</string>
+    <string name="tutorial_step_counter">%1$d / 8. lépés</string>
+    <string name="tutorial_step1_title">1. A 6×6-os tábla</string>
+    <string name="tutorial_step1_body">A Révjog táblája 36 mezőből áll (A–F oszlopok, 1–6 sorok). Mindkét játékos 18 koronggal rendelkezik: Világos és Sötét. A játszma üres tábláról indul.</string>
+    <string name="tutorial_step2_title">2. Két mező felajánlása</string>
+    <string name="tutorial_step2_body">A kör első felében a felajánló játékos két különböző üres mezőt választ — egymás mellett vagy távolabb. Koppints két tetszőleges üres mezőre a táblán!</string>
+    <string name="tutorial_step3_title">3. Színek elosztása</string>
+    <string name="tutorial_step3_body">A kör második felében az ellenfél dönti el, melyik felajánlott mezőre kerüljön a saját korongja, és melyikre a felajánlóé. Válassz a két kiemelt mező közül!</string>
+    <string name="tutorial_step4_title">4. Szerepcsere minden körben</string>
+    <string name="tutorial_step4_body">A két korong véglegesen a táblán marad — nincs mozgatás vagy ütés. A következő körben szerepet cseréltek: aki választott, most felajánl. Pontosan 18 körig tart egy forduló.</string>
+    <string name="tutorial_step5_title">5. A ritkaság törvénye</string>
+    <string name="tutorial_step5_body">Minden teljes 2×2-es négyzet önállóan értékelődik: 1 Világos és 3 Sötét = 1 pont Világosnak; 1 Sötét és 3 Világos = 1 pont Sötétnek. A 2–2 vagy 4–0 elosztás 0 pontot ér.</string>
+    <string name="tutorial_step6_title">6. Átfedő 2×2-es négyzetek</string>
+    <string name="tutorial_step6_body">A 6×6-os táblán 25 átfedő 2×2-es négyzet található. Egyetlen ritka korong akár 4 négyzetben is pontot szerezhet egyszerre! Nézd meg a kiemelt központi mintát.</string>
+    <string name="tutorial_step7_title">7. Alapvető stratégia</string>
+    <string name="tutorial_step7_body">Mivel ellenfeled választ a két felajánlott mező közül, az igazán jó felajánlás olyan kettős csapda, amelyben mindkét lehetséges választás számodra kedvező.</string>
+    <string name="tutorial_step8_title">8. Hivatalos kétfordulós mérkőzés</string>
+    <string name="tutorial_step8_body">A hivatalos versenyjáték két fordulóból áll: a 2. fordulóban az ellenfél ajánl fel először. A két forduló pontjai összeadódnak. Visszavonás és tipp nem engedélyezett.</string>
+    <string name="tutorial_try_now">Próbáld ki a táblán a továbblépéshez!</string>
+    <string name="tutorial_step_completed">Nagyszerű! Léphetsz tovább.</string>
+
+    <!-- Statistics Screen -->
+    <string name="stats_title">Statisztikák</string>
+    <string name="stats_total_games">Összes mérkőzés</string>
+    <string name="stats_wins">Győzelmek</string>
+    <string name="stats_losses">Vereségek</string>
+    <string name="stats_draws">Döntetlenek</string>
+    <string name="stats_win_rate">Győzelmi arány</string>
+    <string name="stats_avg_score">Átlagpontszám</string>
+    <string name="stats_highest_score">Legmagasabb pontszám</string>
+    <string name="stats_longest_streak">Leghosszabb győzelmi sorozat</string>
+    <string name="stats_avg_duration">Átlagos játékidő</string>
+    <string name="stats_by_ai">Eredmények gép erőssége szerint</string>
+    <string name="stats_by_role">Eredmények kezdő szerep szerint</string>
+    <string name="stats_role_proposer">Első felajánlóként</string>
+    <string name="stats_role_allocator">Első választóként</string>
+    <string name="stats_match_history">Korábbi mérkőzések</string>
+    <string name="stats_no_matches">Még nincs befejezett mérkőzés.</string>
+
+    <!-- Achievements -->
+    <string name="achievements_title">Eredmények</string>
+    <string name="achievements_unlocked">Feloldva</string>
+    <string name="achievements_locked">Zárolva</string>
+    <string name="ach_first_victory_title">Első győzelem</string>
+    <string name="ach_first_victory_desc">Nyerj meg egy teljes Révjog mérkőzést.</string>
+    <string name="ach_danube_master_title">A Duna mestere</string>
+    <string name="ach_danube_master_desc">Győzd le a Nehéz szintű gépi ellenfelet.</string>
+    <string name="ach_art_of_rarity_title">A ritkaság művészete</string>
+    <string name="ach_art_of_rarity_desc">Szerezz legalább 8 pontot egyetlen fordulóban.</string>
+    <string name="ach_perfect_proposal_title">A tökéletes felajánlás</string>
+    <string name="ach_perfect_proposal_desc">Szerezz legalább 3 pontot egyetlen körben átfedő négyzetekkel.</string>
+    <string name="ach_strategist_title">A stratéga</string>
+    <string name="ach_strategist_desc">Nyerj meg egy hivatalos kétfordulós mérkőzést.</string>
+    <string name="ach_master_crossing_title">Az átkelés mestere</string>
+    <string name="ach_master_crossing_desc">Győzd le a Mester szintű gépi ellenfelet.</string>
+    <string name="ach_noble_tactician_title">A nemes taktikus</string>
+    <string name="ach_noble_tactician_desc">Nyerj meg egy fordulót legalább 4 pontos különbséggel.</string>
+    <string name="ach_hundred_victories_title">Száz győzelem</string>
+    <string name="ach_hundred_victories_desc">Érj el összesen 100 győzelmet.</string>
+    <string name="ach_clean_sheet_title">Rendíthetetlen védelem</string>
+    <string name="ach_clean_sheet_desc">Nyerj meg egy fordulót úgy, hogy ellenfeled 0 pontot szerez.</string>
+    <string name="ach_winning_streak_title">Királyi lobogó</string>
+    <string name="ach_winning_streak_desc">Érj el 5 egymást követő győzelmet.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Beállítások</string>
+    <string name="settings_language">Nyelv</string>
+    <string name="settings_lang_system">Rendszer nyelve</string>
+    <string name="settings_lang_hu">Magyar</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_audio_section">Hang és rezgés</string>
+    <string name="settings_sound_effects">Hangeffektek</string>
+    <string name="settings_music">Háttérzene</string>
+    <string name="settings_vibration">Rezgés</string>
+    <string name="settings_gameplay_section">Megjelenés és játékmenet</string>
+    <string name="settings_animation_speed">Animáció sebessége</string>
+    <string name="settings_speed_slow">Lassú</string>
+    <string name="settings_speed_normal">Normál</string>
+    <string name="settings_speed_fast">Gyors</string>
+    <string name="settings_board_theme">Tábla témája</string>
+    <string name="theme_peasant">A paraszt táblája</string>
+    <string name="theme_merchant">A kereskedő táblája</string>
+    <string name="theme_noble">A nemes táblája</string>
+    <string name="settings_scoring_overlay">Pontozó 2×2-es négyzetek kiemelése</string>
+    <string name="settings_accessibility_section">Akadálymentesítés</string>
+    <string name="settings_high_contrast">Nagy kontrasztú mód</string>
+    <string name="settings_color_symbols">Színfüggetlen jelölések a korongokon</string>
+    <string name="settings_data_section">Adatok</string>
+    <string name="settings_reset_stats">Statisztikák törlése</string>
+    <string name="settings_reset_confirm_title">Statisztikák törlése</string>
+    <string name="settings_reset_confirm_body">Biztosan törölni szeretnéd az összes mentett statisztikát és mérkőzéselőzményt? Ez a művelet nem vonható vissza.</string>
+
+    <!-- About Screen -->
+    <string name="about_title">A Révjogról</string>
+    <string name="about_intro_title">Modern eredeti társasjáték 1526 ihletésével</string>
+    <string name="about_intro_body">A Révjog (Átkelési jog) egy kortárs, eredeti absztrakt stratégiai táblajáték, amelynek látványvilágát az 1526-os Magyar Királyság reneszánsz kézművessége, a Duna és a Tisza átkelőhelyei ihlették. A történelmi hangulat művészi keret — a játék modern tervezés, nem állítja, hogy 1526-ban valóban létezett.</string>
+    <string name="about_philosophy_title">Filozófia — A ritkaság törvénye</string>
+    <string name="about_philosophy_body">A Révjog két ősi stratégiai elvet ötvöz: a kölcsönös megosztást („én osztok, te választasz”) és a ritkaság értékét. Ahol egyetlen korong áll három ellentétes színű között, ott születik a pont — mert a ritkaság adja az erőt.</string>
+    <string name="about_version">Verzió: 1.0.0 · Teljesen offline, reklámmentes kiadás</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_cell_empty">%1$s mező, üres</string>
+    <string name="cd_cell_light">%1$s mező, Világos korong</string>
+    <string name="cd_cell_dark">%1$s mező, Sötét korong</string>
+    <string name="cd_cell_proposed">%1$s mező, felajánlva</string>
+    <string name="cd_revjog_crest">Révjog címer, 1526</string>
+</resources>

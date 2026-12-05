@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Revjog.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#2C1E16</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_revjog_crest</item>
+        <item name="postSplashScreenTheme">@style/Theme.Revjog</item>
+    </style>
+
+    <style name="Theme.Revjog" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#1E140E</item>
+        <item name="android:navigationBarColor">#1E140E</item>
+    </style>
+</resources>

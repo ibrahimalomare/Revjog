@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+    <!-- Heraldic Shield Outline -->
+    <path
+        android:fillColor="#2C1E16"
+        android:strokeColor="#C59B43"
+        android:strokeWidth="3.5"
+        android:pathData="M24,18 H136 V88 C136,120 108,142 80,150 C52,142 24,120 24,88 Z" />
+    <!-- Inner Brass Filigree -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#9C7A33"
+        android:strokeWidth="1.4"
+        android:pathData="M31,25 H129 V86 C129,114 104,134 80,141 C56,134 31,114 31,86 Z" />
+    <!-- Danube & Tisza Twin River Waves -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#4A748A"
+        android:strokeWidth="3.2"
+        android:pathData="M36,112 Q58,104 80,112 T124,112" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#4A748A"
+        android:strokeWidth="2.4"
+        android:pathData="M44,122 Q62,116 80,122 T116,122" />
+    <!-- 2x2 Rarity Grid -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C59B43"
+        android:strokeWidth="2"
+        android:pathData="M48,36 H112 V100 H48 Z M80,36 V100 M48,68 H112" />
+    <!-- 1 Light Bone Disc + 3 Dark Ebony Discs -->
+    <path
+        android:fillColor="#F4EAD5"
+        android:strokeColor="#C59B43"
+        android:strokeWidth="2"
+        android:pathData="M64,41 A11,11 0 1,0 64,63 A11,11 0 1,0 64,41 Z" />
+    <path
+        android:fillColor="#C59B43"
+        android:pathData="M64,48 A4,4 0 1,0 64,56 A4,4 0 1,0 64,48 Z" />
+    <path
+        android:fillColor="#1C1410"
+        android:strokeColor="#9C7A33"
+        android:strokeWidth="1.8"
+        android:pathData="M96,41 A11,11 0 1,0 96,63 A11,11 0 1,0 96,41 Z" />
+    <path
+        android:fillColor="#1C1410"
+        android:strokeColor="#9C7A33"
+        android:strokeWidth="1.8"
+        android:pathData="M64,73 A11,11 0 1,0 64,95 A11,11 0 1,0 64,73 Z" />
+    <path
+        android:fillColor="#1C1410"
+        android:strokeColor="#9C7A33"
+        android:strokeWidth="1.8"
+        android:pathData="M96,73 A11,11 0 1,0 96,95 A11,11 0 1,0 96,73 Z" />
+</vector>

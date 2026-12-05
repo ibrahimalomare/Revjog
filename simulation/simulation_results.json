@@ -1,0 +1,66 @@
+{
+  "invariants_verified": true,
+  "seed": 1526,
+  "suites": {
+    "beginner_vs_beginner_10000": {
+      "rounds": 10000,
+      "first_proposer_win_pct": 44.27,
+      "second_player_win_pct": 42.13,
+      "draw_pct": 13.6,
+      "zero_score_games": 0,
+      "zero_score_pct": 0.0,
+      "avg_first_score": 6.279,
+      "avg_second_score": 6.182,
+      "avg_abs_score_diff": 2.316,
+      "max_single_round_score": 15,
+      "avg_decision_ms": 0.0098,
+      "wall_time_s": 4.93
+    },
+    "official_two_round_2000_matches": {
+      "matches": 2000,
+      "total_rounds": 4000,
+      "player_a_win_pct": 43.7,
+      "player_b_win_pct": 42.05,
+      "draw_pct": 14.25,
+      "avg_combined_abs_diff": 2.352
+    },
+    "ai_difficulty_ladder": {
+      "EASY_vs_BEGINNER": {
+        "rounds": 200,
+        "strong_win_pct": 85.5,
+        "weak_win_pct": 8.5,
+        "draw_pct": 6.0,
+        "avg_decision_ms": 0.289
+      },
+      "MEDIUM_vs_EASY": {
+        "rounds": 100,
+        "strong_win_pct": 61.0,
+        "weak_win_pct": 28.0,
+        "draw_pct": 11.0,
+        "avg_decision_ms": 3.36
+      },
+      "HARD_vs_MEDIUM": {
+        "rounds": 40,
+        "strong_win_pct": 17.5,
+        "weak_win_pct": 67.5,
+        "draw_pct": 15.0,
+        "avg_decision_ms": 10.314
+      },
+      "MASTER_vs_HARD": {
+        "rounds": 30,
+        "strong_win_pct": 50.0,
+        "weak_win_pct": 50.0,
+        "draw_pct": 0.0,
+        "avg_decision_ms": 15.864
+      },
+      "MEDIUM_vs_MEDIUM": {
+        "rounds": 100,
+        "strong_win_pct": 39.0,
+        "weak_win_pct": 31.0,
+        "draw_pct": 30.0,
+        "avg_decision_ms": 6.205
+      }
+    }
+  },
+  "peak_memory_kb": 271.36
+}

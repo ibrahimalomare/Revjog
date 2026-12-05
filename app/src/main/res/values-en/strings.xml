@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Identity -->
+    <string name="app_name">Révjog</string>
+    <string name="app_subtitle">Right of Crossing</string>
+    <string name="app_year">1526</string>
+    <string name="app_motto">Rarity gives strength.</string>
+
+    <!-- Navigation & Main Menu -->
+    <string name="menu_new_game">New Game</string>
+    <string name="menu_continue_game">Continue Game</string>
+    <string name="menu_local_multiplayer">Local Multiplayer</string>
+    <string name="menu_vs_ai">Play Against AI</string>
+    <string name="menu_ai_vs_ai">Computer vs. Computer</string>
+    <string name="menu_practice_mode">Practice Mode</string>
+    <string name="menu_learn_to_play">Learn to Play</string>
+    <string name="menu_statistics">Statistics</string>
+    <string name="menu_achievements">Achievements</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_about">About Révjog</string>
+
+    <!-- Core Game Terminology -->
+    <string name="phase_propose">Propose</string>
+    <string name="phase_choose">Choose</string>
+    <string name="color_light">Light</string>
+    <string name="color_dark">Dark</string>
+    <string name="result_victory">Victory</string>
+    <string name="result_defeat">Defeat</string>
+    <string name="result_draw">Draw</string>
+    <string name="law_of_rarity">Law of Rarity</string>
+
+    <!-- AI Difficulties -->
+    <string name="ai_beginner">Beginner</string>
+    <string name="ai_easy">Easy</string>
+    <string name="ai_medium">Medium</string>
+    <string name="ai_hard">Hard</string>
+    <string name="ai_master">Master</string>
+
+    <!-- Game Configuration -->
+    <string name="config_title">Match Configuration</string>
+    <string name="config_game_mode">Game Mode</string>
+    <string name="config_match_format">Match Format</string>
+    <string name="config_single_round">Single-Round Casual</string>
+    <string name="config_official_two_round">Official Two-Round Match</string>
+    <string name="config_player_light_name">Light Player Name</string>
+    <string name="config_player_dark_name">Dark Player Name</string>
+    <string name="config_default_player_1">Player 1</string>
+    <string name="config_default_player_2">Player 2</string>
+    <string name="config_human_color">Your Color</string>
+    <string name="config_starting_proposer">Starting Proposer</string>
+    <string name="config_ai_difficulty">AI Difficulty</string>
+    <string name="config_ai_light_difficulty">Light AI Difficulty</string>
+    <string name="config_ai_dark_difficulty">Dark AI Difficulty</string>
+    <string name="config_turn_timer">Optional Turn Timer</string>
+    <string name="config_timer_off">No Limit</string>
+    <string name="config_timer_seconds">%1$d s</string>
+    <string name="config_start_match">Start Match</string>
+
+    <!-- Gameplay Screen -->
+    <string name="game_round_indicator">Round %1$d of %2$d</string>
+    <string name="game_turn_indicator">Turn %1$d / 18</string>
+    <string name="game_remaining_cells">Empty cells: %1$d</string>
+    <string name="game_propose_instruction">%1$s to Propose: select any two distinct empty positions.</string>
+    <string name="game_propose_one_selected">Selected: %1$s — choose a second empty position.</string>
+    <string name="game_propose_ready">Proposal ready: %1$s and %2$s.</string>
+    <string name="game_choose_instruction">%1$s to Choose: decide which proposed cell receives your disc.</string>
+    <string name="game_confirm_proposal">Confirm Proposal</string>
+    <string name="game_clear_selection">Clear Selection</string>
+    <string name="game_confirm_allocation">Confirm Choice</string>
+    <string name="game_allocation_preview_option">Your disc: %1$s · Opponent: %2$s (Score: %3$d–%4$d)</string>
+    <string name="game_ai_thinking">AI is thinking…</string>
+    <string name="game_overlay_toggle">Scoring Squares</string>
+    <string name="game_undo">Undo</string>
+    <string name="game_hint">Hint</string>
+    <string name="game_pause">Pause</string>
+    <string name="game_resume">Resume</string>
+    <string name="game_speed">Speed</string>
+    <string name="game_start_round_2">Start Round 2</string>
+    <string name="game_round_1_complete">Round 1 complete (%1$d – %2$d). Starting roles reverse for Round 2.</string>
+    <string name="game_exit_confirm_title">Leave Match</string>
+    <string name="game_exit_confirm_body">Your current progress is saved automatically and can be resumed anytime.</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_back">Back</string>
+    <string name="action_next">Next</string>
+    <string name="action_finish">Finish</string>
+
+    <!-- Strategic Hints -->
+    <string name="hint_immediate_rarity">Hint (%1$s): Secures an immediate Law of Rarity point.</string>
+    <string name="hint_block_rarity">Hint (%1$s): Blocks your opponent from scoring a 2×2 rarity square.</string>
+    <string name="hint_create_trap">Hint (%1$s): Creates favorable tension across nearby 2×2 squares.</string>
+    <string name="hint_interior_control">Hint (%1$s): Interior positions influence 4 overlapping 2×2 squares.</string>
+    <string name="hint_balanced">Hint (%1$s): Balanced proposal against either opponent allocation.</string>
+
+    <!-- Results Screen -->
+    <string name="results_title">Match Results</string>
+    <string name="results_winner_banner">%1$s Wins!</string>
+    <string name="results_draw_banner">Drawn Match</string>
+    <string name="results_final_score">Final Score</string>
+    <string name="results_round_1">Round 1</string>
+    <string name="results_round_2">Round 2</string>
+    <string name="results_combined">Combined Score</string>
+    <string name="results_duration">Duration: %1$s</string>
+    <string name="results_scoring_squares">Scoring 2×2 Squares (%1$d)</string>
+    <string name="results_rematch">Rematch</string>
+    <string name="results_replay">Replay</string>
+    <string name="results_main_menu">Main Menu</string>
+
+    <!-- Replay Screen -->
+    <string name="replay_title">Match Replay</string>
+    <string name="replay_turn_detail">Turn %1$d · Proposed: %2$s, %3$s · %4$s chose: %5$s</string>
+    <string name="replay_initial_board">Initial position — empty 6×6 board</string>
+
+    <!-- Interactive Tutorial (8 Steps) -->
+    <string name="tutorial_title">Interactive Tutorial</string>
+    <string name="tutorial_step_counter">Step %1$d of 8</string>
+    <string name="tutorial_step1_title">1. The 6×6 Board</string>
+    <string name="tutorial_step1_body">Révjog is played on a 6×6 grid of 36 squares (columns A–F, rows 1–6). Each player has 18 discs — Light and Dark. The board begins completely empty.</string>
+    <string name="tutorial_step2_title">2. Selecting Two Positions</string>
+    <string name="tutorial_step2_body">In Phase A (Propose), the proposing player picks any two distinct empty squares, adjacent or far apart. Tap two empty squares on the board now!</string>
+    <string name="tutorial_step3_title">3. Allocating Colors</string>
+    <string name="tutorial_step3_body">In Phase B (Choose), the opponent decides which of the two proposed squares gets their disc and which gets the proposer\'s disc. Tap one of the highlighted squares!</string>
+    <string name="tutorial_step4_title">4. Alternating Roles</string>
+    <string name="tutorial_step4_body">Both discs stay permanently on the board — no movement or capture. Next turn, players swap roles: the allocator becomes the proposer. A round ends after exactly 18 turns.</string>
+    <string name="tutorial_step5_title">5. The Law of Rarity</string>
+    <string name="tutorial_step5_body">Each completed 2×2 square is evaluated independently: 1 Light + 3 Dark awards 1 point to Light; 1 Dark + 3 Light awards 1 point to Dark. 2–2 and 4–0 squares score 0.</string>
+    <string name="tutorial_step6_title">6. Overlapping Scoring Squares</string>
+    <string name="tutorial_step6_body">There are 25 overlapping 2×2 squares on the 6×6 grid. A single rare interior disc can score in up to 4 squares at once! Observe the highlighted center formation.</string>
+    <string name="tutorial_step7_title">7. Basic Strategy</string>
+    <string name="tutorial_step7_body">Because your opponent always chooses the allocation, strong proposals create balanced forks where either allocation benefits your long-term rarity structure.</string>
+    <string name="tutorial_step8_title">8. Official Competitive Matches</string>
+    <string name="tutorial_step8_body">An official match lasts two rounds with reversed starting proposers. Combined scores across both rounds determine the winner. Undo and hints are disabled in official play.</string>
+    <string name="tutorial_try_now">Try it directly on the board to continue!</string>
+    <string name="tutorial_step_completed">Well done! You may continue.</string>
+
+    <!-- Statistics Screen -->
+    <string name="stats_title">Statistics</string>
+    <string name="stats_total_games">Total Games</string>
+    <string name="stats_wins">Wins</string>
+    <string name="stats_losses">Losses</string>
+    <string name="stats_draws">Draws</string>
+    <string name="stats_win_rate">Win Percentage</string>
+    <string name="stats_avg_score">Average Score</string>
+    <string name="stats_highest_score">Highest Score</string>
+    <string name="stats_longest_streak">Longest Win Streak</string>
+    <string name="stats_avg_duration">Average Duration</string>
+    <string name="stats_by_ai">Results by AI Difficulty</string>
+    <string name="stats_by_role">Results by Starting Role</string>
+    <string name="stats_role_proposer">Starting as Proposer</string>
+    <string name="stats_role_allocator">Starting as Allocator</string>
+    <string name="stats_match_history">Match History</string>
+    <string name="stats_no_matches">No completed matches yet.</string>
+
+    <!-- Achievements -->
+    <string name="achievements_title">Achievements</string>
+    <string name="achievements_unlocked">Unlocked</string>
+    <string name="achievements_locked">Locked</string>
+    <string name="ach_first_victory_title">First Victory</string>
+    <string name="ach_first_victory_desc">Win your first complete match of Révjog.</string>
+    <string name="ach_danube_master_title">The Danube Master</string>
+    <string name="ach_danube_master_desc">Defeat the Hard AI opponent.</string>
+    <string name="ach_art_of_rarity_title">The Art of Rarity</string>
+    <string name="ach_art_of_rarity_desc">Score 8 or more points in a single round.</string>
+    <string name="ach_perfect_proposal_title">The Perfect Proposal</string>
+    <string name="ach_perfect_proposal_desc">Earn 3 or more points in a single turn from overlapping squares.</string>
+    <string name="ach_strategist_title">The Strategist</string>
+    <string name="ach_strategist_desc">Win an Official Two-Round Competitive Match.</string>
+    <string name="ach_master_crossing_title">Master of the Crossing</string>
+    <string name="ach_master_crossing_desc">Defeat the Master AI opponent.</string>
+    <string name="ach_noble_tactician_title">The Noble Tactician</string>
+    <string name="ach_noble_tactician_desc">Win a round by a margin of 4 or more points.</string>
+    <string name="ach_hundred_victories_title">Hundred Victories</string>
+    <string name="ach_hundred_victories_desc">Accumulate 100 total victories.</string>
+    <string name="ach_clean_sheet_title">Unyielding Defense</string>
+    <string name="ach_clean_sheet_desc">Win a round while holding your opponent to 0 points.</string>
+    <string name="ach_winning_streak_title">Royal Banner</string>
+    <string name="ach_winning_streak_desc">Achieve a 5-game winning streak.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_lang_system">Device Language</string>
+    <string name="settings_lang_hu">Magyar</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_audio_section">Audio &amp; Haptics</string>
+    <string name="settings_sound_effects">Sound Effects</string>
+    <string name="settings_music">Background Music</string>
+    <string name="settings_vibration">Vibration</string>
+    <string name="settings_gameplay_section">Appearance &amp; Gameplay</string>
+    <string name="settings_animation_speed">Animation Speed</string>
+    <string name="settings_speed_slow">Slow</string>
+    <string name="settings_speed_normal">Normal</string>
+    <string name="settings_speed_fast">Fast</string>
+    <string name="settings_board_theme">Board Theme</string>
+    <string name="theme_peasant">The Peasant\'s Board</string>
+    <string name="theme_merchant">The Merchant\'s Board</string>
+    <string name="theme_noble">The Noble\'s Board</string>
+    <string name="settings_scoring_overlay">Highlight Scoring 2×2 Squares</string>
+    <string name="settings_accessibility_section">Accessibility</string>
+    <string name="settings_high_contrast">High Contrast Mode</string>
+    <string name="settings_color_symbols">Color-Independent Disc Symbols</string>
+    <string name="settings_data_section">Data</string>
+    <string name="settings_reset_stats">Reset Statistics</string>
+    <string name="settings_reset_confirm_title">Reset Statistics</string>
+    <string name="settings_reset_confirm_body">Are you sure you want to permanently clear all saved statistics and match history?</string>
+
+    <!-- About Screen -->
+    <string name="about_title">About Révjog</string>
+    <string name="about_intro_title">A Modern Original Strategy Game Inspired by 1526</string>
+    <string name="about_intro_body">Révjog (Right of Crossing) is an original modern abstract strategy board game whose visual craftsmanship draws inspiration from the sixteenth-century Kingdom of Hungary and the historic crossings of the Danube and Tisza rivers. The 1526 setting is purely artistic inspiration and does not claim historical existence.</string>
+    <string name="about_philosophy_title">Philosophy — The Law of Rarity</string>
+    <string name="about_philosophy_body">Révjog unites two timeless principles: mutual division (“I propose, you choose”) and the strength of rarity. Where a single disc stands surrounded by three of the opposing color, a point is born — for rarity gives strength.</string>
+    <string name="about_version">Version 1.0.0 · Completely offline, ad-free edition</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_cell_empty">Square %1$s, empty</string>
+    <string name="cd_cell_light">Square %1$s, Light disc</string>
+    <string name="cd_cell_dark">Square %1$s, Dark disc</string>
+    <string name="cd_cell_proposed">Square %1$s, proposed</string>
+    <string name="cd_revjog_crest">Révjog Crest, 1526</string>
+</resources>
